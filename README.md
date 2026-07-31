@@ -38,6 +38,40 @@ Hive Data Warehouse
       ▼
 Apache Superset Dashboard
 ```
+---
+
+## Project Structure
+
+```text
+real-time-ecommerce-bigdata/
+├── config/
+├── docker/
+├── generator/
+├── kafka/
+├── spark/
+├── hive/
+├── dashboard/
+├── scripts/
+├── docs/
+├── data/
+├── logs/
+└── tests/
+```
+
+| Directory | Purpose | Description |
+|-----------|---------|-------------|
+| `config/` | Configuration files | Store application configuration files.（统一管理配置文件） |
+| `docker/` | Docker resources | Dockerfiles and container configurations.（Docker 配置） |
+| `generator/` | Order generator | Generate simulated e-commerce orders.（订单模拟器） |
+| `kafka/` | Kafka module | Kafka producers and consumers.（Kafka 模块） |
+| `spark/` | Spark jobs | Streaming ETL applications.（Spark 实时处理） |
+| `hive/` | Hive SQL | Hive DDL and DML scripts.（Hive SQL 脚本） |
+| `dashboard/` | Dashboard resources | Superset dashboards and screenshots.（BI 仪表盘资源） |
+| `scripts/` | Utility scripts | Start, stop and maintenance scripts.（运维脚本） |
+| `docs/` | Project documents | Architecture and learning documents.（项目文档） |
+| `data/` | Local datasets | Sample and temporary data.（本地测试数据） |
+| `logs/` | Runtime logs | Application logs.（运行日志） |
+| `tests/` | Test code | Unit and integration tests.（测试代码） |
 
 ---
 

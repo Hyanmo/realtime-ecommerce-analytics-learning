@@ -112,16 +112,16 @@ Initialize the project structure.
 
 ### Tasks
 
-- [ ] Create Git repository
-- [ ] Create project folders
-- [ ] Initialize README
-- [ ] Create docker-compose.yml
+- [x] Create Git repository
+- [x] Create project folders
+- [x] Initialize README
+- [x] Create docker-compose.yml
 
 ### Status
 
 ```
 
-⏳ Not Started
+✅ Completed
 
 ```
 
@@ -129,7 +129,11 @@ Initialize the project structure.
 
 ```
 
-None
+明确项目结构，项目各个组件之间关系。
+docker-compose.yml 中定义了项目的各个组件，包括 Kafka、Spark、HDFS、Hive、Superset 等。
+
+Clarify structure and the relationship between components.
+In docker-compose.yml, each component is defined as a service with its own container name.
 
 ```
 
@@ -587,7 +591,7 @@ project/
 
 | Date | Phase | Status | Notes |
 |------|-------|--------|------|
-| YYYY-MM-DD | Phase 1 | ✅ | Project initialized |
+| 2026-07-31 | Phase 1 | ✅ | Project initialized |
 
 ---
 
