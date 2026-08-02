@@ -221,7 +221,6 @@ Kafka会提供一个启动程序，所以我们只需要控制特定变量即可
 Kafka provide a program to start Kafka cluster. So we just need to control the environment variables.
 
 
-
 ```
 
 ---
@@ -253,6 +252,13 @@ Learn Kafka basics.
 ```
 
 ⏳ Not Started
+
+```
+
+### Notes
+
+```
+#Order Generator -> Producer -> Topic -> Partition -> Consumer -> Offset
 
 ```
 
@@ -562,16 +568,35 @@ project/
 ### Concept
 
 ```
-
-...
+Kafka is a distributed streaming platform. It is used to process and store events. It like a postman for data. And it appends events like logs. One kind of event is called a `topic`. And `partition` is a way to divide a topic into multiple parts. Each partition is a sequence of events. So customers will get messages very quickly. `offset` is used to track the position of the message in the partition. It makes us can read messages from any position in the partition.
 
 ```
 
 ### Commands
 
-```
+```bash
+# Kafka bash
+docker exec -it kafka bash
 
-...
+# Kafka check topics
+/opt/kafka/bin/kafka-topics.sh --list --bootstrap-server kafka:9092
+
+# Kafka create topic
+/opt/kafka/bin/kafka-topics.sh \
+--create \
+--topic orders \
+--partitions 3 \
+--replication-factor 1 \
+--bootstrap-server kafka:9092
+
+# Kafka describe topic
+/opt/kafka/bin/kafka-topics.sh \
+--describe \
+--topic orders \
+--bootstrap-server kafka:9092
+
+# Kafka metadata log
+ls /tmp/kafka-logs
 
 ```
 
