@@ -243,7 +243,7 @@ Learn Kafka basics.
 
 ### Tasks
 
-- [ ] Create Topic
+- [x] Create Topic
 - [ ] Send Messages
 - [ ] Receive Messages
 
@@ -597,6 +597,17 @@ docker exec -it kafka bash
 
 # Kafka metadata log
 ls /tmp/kafka-logs
+
+# Kafka Producer(/opt/kafka/bin/kafka-console-producer.sh)
+/opt/kafka/bin/kafka-console-producer.sh \
+--topic orders \
+--bootstrap-server kafka:9092
+
+# Kafka Consumer(/opt/kafka/bin/kafka-console-consumer.sh)
+/opt/kafka/bin/kafka-console-consumer.sh \
+--topic orders \
+--bootstrap-server kafka:9092 \
+--from-beginning
 
 ```
 
