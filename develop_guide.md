@@ -147,10 +147,57 @@ Deploy all services using Docker Compose.
 
 （部署开发环境。）
 
+### Deployment Workflow （部署流程）
+
+All services are deployed using Docker Compose.
+（所有服务使用 Docker Compose 部署。）
+
+Configuration is separated into three parts:
+
+（配置分为三部分：）
+
+* `.env`: Store environment variables, such as image versions, ports, and IDs.
+  （保存环境变量，如镜像版本、端口和 ID。）
+
+* `docker-compose.yml`: Define services, containers, networks, and volumes.
+  （定义服务、容器、网络和数据挂载。）
+
+* `config/`: Store custom software configuration files.
+  （保存需要手动维护的软件配置。）
+
+* `data/`: Store persistent service data.
+  （保存服务运行数据。）
+
+Deployment steps:
+
+（部署步骤：）
+
+1. Configure `.env` and service settings.
+   （配置环境变量和服务参数。）
+
+2. Initialize required storage or metadata.
+   （初始化需要的存储或元数据。）
+
+3. Start services:
+
+```bash
+docker compose up -d
+```
+
+4. Check service status:
+
+```bash
+docker compose ps
+```
+
+This workflow will be used for Kafka, Spark, Hive, and other services.
+
+（该流程适用于 Kafka、Spark、Hive 等所有服务。）
+
+
 ### Tasks
 
-- [ ] Kafka
-- [ ] Zookeeper
+- [x] Kafka(KRaft)
 - [ ] Spark
 - [ ] Hive
 - [ ] HDFS
@@ -160,7 +207,7 @@ Deploy all services using Docker Compose.
 
 ```
 
-⏳ Not Started
+🔄 In Progress
 
 ```
 
@@ -168,7 +215,12 @@ Deploy all services using Docker Compose.
 
 ```
 
-None
+Apache Kafka docs official：[https://kafka.apache.org/](https://kafka.apache.org/)
+Kafka会提供一个启动程序，所以我们只需要控制特定变量即可，如 Kafka 镜像版本、端口、ID 等。
+
+Kafka provide a program to start Kafka cluster. So we just need to control the environment variables.
+
+
 
 ```
 
@@ -594,6 +646,9 @@ project/
 | Date | Phase | Status | Notes |
 |------|-------|--------|------|
 | 2026-07-31 | Phase 1 | ✅ | Project initialized |
+| 2026-08-02 | Phase 2 | 🔄 In Progress | Deployed Kafka(Singal mode) |
+
+
 
 ---
 
