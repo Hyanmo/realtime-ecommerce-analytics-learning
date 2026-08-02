@@ -251,14 +251,16 @@ Learn Kafka basics.
 
 ```
 
-⏳ Not Started
+🔄 In Progress
 
 ```
 
 ### Notes
 
 ```
-#Order Generator -> Producer -> Topic -> Partition -> Consumer -> Offset
+# Order Generator -> Producer -> Topic -> Partition -> Consumer -> Offset
+
+
 
 ```
 
@@ -607,7 +609,14 @@ ls /tmp/kafka-logs
 /opt/kafka/bin/kafka-console-consumer.sh \
 --topic orders \
 --bootstrap-server kafka:9092 \
---from-beginning
+--from-beginning \
+--group console-consumer-95794
+
+# Check consumer group and committed offsets
+/opt/kafka/bin/kafka-consumer-groups.sh \
+--bootstrap-server kafka:9092 \
+--describe \
+--group console-consumer-95794
 
 ```
 
@@ -683,6 +692,7 @@ ls /tmp/kafka-logs
 |------|-------|--------|------|
 | 2026-07-31 | Phase 1 | ✅ | Project initialized |
 | 2026-08-02 | Phase 2 | 🔄 In Progress | Deployed Kafka(Singal mode) |
+| 2026-08-02 | Phase 3 | 🔄 In Progress | Tested Kafka producer and consumer with built-in tools |
 
 
 
